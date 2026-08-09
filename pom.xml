@@ -32,7 +32,7 @@
         <maven-surefire-plugin.version>3.5.2</maven-surefire-plugin.version>
         <maven-failsafe-plugin.version>3.5.2</maven-failsafe-plugin.version>
         <jacoco.version>0.8.12</jacoco.version>
-        <postgresql.runtime.version>42.7.3</postgresql.runtime.version>
+        <postgresql.runtime.version>42.7.13</postgresql.runtime.version>
     </properties>
 
     <dependencies>
