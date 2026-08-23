@@ -11,7 +11,7 @@
              existem no Maven, mas são banidas do Maven Central há anos
              justamente porque tornam a build não-reprodutível: o mesmo
              pom.xml passa a baixar coisas diferentes em dias diferentes. -->
-        <version>4.1.0</version>
+        <version>4.1.1</version>
         <relativePath/>
     </parent>
 
